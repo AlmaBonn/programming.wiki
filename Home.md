@@ -15,9 +15,3 @@ Informationen zur Vorlesung finden Sie auf der
 1. [Grundlagen des Linux Terminals](Grundlagen-des-Linux-Terminals)
 2. [Grundlagen der C Programmierung](Grundlagen-der-C-Programmierung)
 3. [Grundlagen von Make](Grundlagen-von-Make)
-
-## Spezielleres zu den Mikrochips
-
-4. [Wichtige Hinweise zum Mikrochip](Wichtige-Hinweise-zum-Mikrochip)
-5. [Einrichten der Mikrochips](Einrichten-der-Mikrochips)
-6. [Nutzung von Printf](Nutzung-von-Printf)
